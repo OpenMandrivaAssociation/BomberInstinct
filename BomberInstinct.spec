@@ -1,7 +1,7 @@
 Summary:	Kill the other players with bombs that throw flames
 Name:		BomberInstinct
 Version:	0.8.9
-Release:	15
+Release:	16
 License:	GPL
 Group:		Games/Arcade
 Source:		%{name}-%{version}.tar.bz2
